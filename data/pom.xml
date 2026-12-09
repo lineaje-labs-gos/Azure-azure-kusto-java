@@ -1,10 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
-    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
   <groupId>com.microsoft.azure.kusto</groupId>
   <artifactId>kusto-data</artifactId>
-  <version>4.0.4-lineaje-01</version>
+  <version>4.0.4-lineaje-02</version>
   <name>Kusto data client library</name>
   <description>Kusto client library for executing queries and retrieving data</description>
   <url>https://github.com/Azure/azure-kusto-java/tree/master/data</url>
@@ -22,8 +20,10 @@
     </developer>
   </developers>
   <scm>
-    <connection>scm:git:https://github.com/Azure/azure-kusto-java</connection>
-    <url>scm:git:https://github.com/Azure/azure-kusto-java</url>
+    <connection>scm:git:Azure-azure-kusto-java</connection>
+    <developerConnection>scm:git:Azure-azure-kusto-java</developerConnection>
+    <url>Azure-azure-kusto-java</url>
+    <tag>4.0.4-lineaje-02</tag>
   </scm>
   <distributionManagement>
     <downloadUrl>https://github.com/Azure/azure-kusto-java/releases</downloadUrl>
@@ -140,4 +140,34 @@
       </dependency>
     </dependencies>
   </dependencyManagement>
+  <contributors>
+    <contributor>
+      <name>Lineaje DepFixer</name>
+      <email>221268890+Lineaje-DepFixer@users.noreply.github.com</email>
+    </contributor>
+  </contributors>
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-gpg-plugin</artifactId>
+        <version>3.2.4</version>
+        <executions>
+          <execution>
+            <id>sign-artifacts</id>
+            <phase>verify</phase>
+            <goals>
+              <goal>sign</goal>
+            </goals>
+          </execution>
+        </executions>
+        <configuration>
+          <gpgArguments>
+            <arg>--pinentry-mode</arg>
+            <arg>loopback</arg>
+          </gpgArguments>
+        </configuration>
+      </plugin>
+    </plugins>
+  </build>
 </project>
