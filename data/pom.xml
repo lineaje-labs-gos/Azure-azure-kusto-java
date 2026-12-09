@@ -138,6 +138,11 @@
         <artifactId>netty-codec-http</artifactId>
         <version>4.2.19.Final</version>
       </dependency>
+      <dependency>
+        <groupId>com.nimbusds</groupId>
+        <artifactId>nimbus-jose-jwt</artifactId>
+        <version>9.48</version>
+      </dependency>
     </dependencies>
   </dependencyManagement>
   <contributors>
